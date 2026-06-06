@@ -1,0 +1,9 @@
+VM Build Report
+----------------
+Total VMs Built: 8
+
+VM Builds by Department:
+Finance: 2
+HR: 2
+Engineering: 3
+Operations: 1
